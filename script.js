@@ -118,9 +118,9 @@ function closeOnBackdrop(event) {
 
 /* Mini-App 2: Photo Viewer */
 const photos = [
-  { src: "images/pic1.jpeg", fallback: "https://placehold.co/500x500/ffe3ee/ff1e78?text=Add+pic1.jpeg", caption: "🐼 Chief Snack & Nap Officer" },
-  { src: "images/pic2.jpeg", fallback: "https://placehold.co/500x500/ffe3ee/ff1e78?text=Add+pic2.jpeg", caption: "🎀 Cute Until Snack Time Ends" },
-  { src: "images/pic3.jpeg", fallback: "https://placehold.co/500x500/ffe3ee/ff1e78?text=Add+pic3.jpeg", caption: "✨ Official Favorite Panda" }
+  { src: "pic1.jpeg", fallback: "https://placehold.co/500x500/ffe3ee/ff1e78?text=Add+pic1.jpeg", caption: "🐼 Chief Snack & Nap Officer" },
+  { src: "pic2.jpeg", fallback: "https://placehold.co/500x500/ffe3ee/ff1e78?text=Add+pic2.jpeg", caption: "🎀 Cute Until Snack Time Ends" },
+  { src: "pic3.jpeg", fallback: "https://placehold.co/500x500/ffe3ee/ff1e78?text=Add+pic3.jpeg", caption: "✨ Official Favorite Panda" }
 ];
 let currentPhoto = 0;
 
